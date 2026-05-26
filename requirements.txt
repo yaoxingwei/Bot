@@ -1,0 +1,11 @@
+# Core (stdlib only — no external dependencies needed)
+# Python 3.10+ is required.
+
+# Optional: for markdown reports with nicer formatting
+# pip install rich
+
+# To use DeepSeek or any OpenAI-compatible API, set env var:
+#   export DEEPSEEK_API_KEY=sk-your-key-here
+
+# To send WhatsApp messages, ensure the wacli binary is built:
+#   cd .. && go build -o dist/wacli ./cmd/wacli

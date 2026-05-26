@@ -1,0 +1,57 @@
+{
+  "wacli_bin": "third_party/wacli/dist/wacli",
+  "store_dir": "",
+  "state_dir": "state",
+  "data_dir": "data",
+  "docs_dir": "company_docs",
+  "export_dir": "exports",
+  "knowledge_file": "company_docs/sales_manual.md",
+  "knowledge_max_chars": 6000,
+  "context_max_chars": 12000,
+  "inbound_scan_limit": 20,
+  "sync_before_poll": true,
+  "max_history_chars": 16000,
+  "greeting_inactive_days": 7,
+  "greeting_interval_hours": 24,
+  "max_history_for_llm": 30,
+  "llm_file_routing": false,
+  "model": {
+    "provider": "deepseek",
+    "base_url": "https://api.deepseek.com",
+    "model": "deepseek-chat",
+    "api_key_env": "DEEPSEEK_API_KEY",
+    "temperature": 0.3,
+    "response_format_json": false,
+    "force_ipv4": false,
+    "timeout_seconds": 60
+  },
+  "polling": {
+    "hot_seconds": 5,
+    "hot_window_seconds": 300,
+    "cold_start_seconds": 20,
+    "cold_max_seconds": 180
+  },
+  "file_retry": {
+    "max_attempts": 12,
+    "base_delay_seconds": 60,
+    "max_delay_seconds": 3600
+  },
+  "files": [
+    {
+      "id": "product-catalog",
+      "label": "Product Catalog",
+      "path": "product_manuals/JXXDProductsIntroduction_new.pdf",
+      "caption": "JXXD Product Catalog"
+    },
+    {
+      "id": "price-list",
+      "label": "Price List",
+      "path": "product_manuals/JXXDPricelist.pdf",
+      "caption": "JXXD Price List"
+    }
+  ],
+  "owners": [],
+  "system_prompt": "",
+  "greeting_message": "",
+  "bot_name": "JXXD Sales"
+}

@@ -1,0 +1,820 @@
+Sales Bot v1.0.0 started.
+  Model: deepseek-chat
+  CRM data: data/crm.db
+  State dir: state
+  Polling: hot=5.0s cold=(20.0s→180.0s)
+Press Ctrl+C to stop.
+[compression] Worker started
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Processing: chat=8617358540915@s.whatsapp.net id=3EB04C799723964E380921 text=你好。在吗
+Sent to 8617358540915@s.whatsapp.net: Sent to 8617358540915@s.whatsapp.net (id 3EB0E538764F33AF485549)
+Poll: handled=1 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=20.0s
+Poll: handled=0 next_sleep=30.0s
+Poll: handled=0 next_sleep=45.0s
+Poll: handled=0 next_sleep=67.5s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=101.2s
+Poll: handled=0 next_sleep=151.9s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Processing: chat=8615881199040@s.whatsapp.net id=ACDD6759BAB3DCA2DD84AB078ACDD2A6 text=？？
+Sent to 8615881199040@s.whatsapp.net: Sent to 8615881199040@s.whatsapp.net (id 3EB037523C485FD4360CFC)
+Processing: chat=8613880960168@s.whatsapp.net id=2AAEB3D4B66273B9DE10 text=你好，我想多了解一些信息
+Sent to 8613880960168@s.whatsapp.net: Sent to 8613880960168@s.whatsapp.net (id 3EB0279FDD8A57BE735071)
+Poll: handled=2 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Processing: chat=8613880960168@s.whatsapp.net id=2A42209934B391FDB56F text=我想要等离子刀头
+Sent to 8613880960168@s.whatsapp.net: Sent to 8613880960168@s.whatsapp.net (id 3EB058078497236DCD5442)
+Poll: handled=1 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Processing: chat=8613880960168@s.whatsapp.net id=2A9F5C39993BB40B26D8 text=但是我都不知道你们的产品能不能适配我的设备呢
+Sent to 8613880960168@s.whatsapp.net: Sent to 8613880960168@s.whatsapp.net (id 3EB05C870C9F49719B45AD)
+Poll: handled=1 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Processing: chat=8613880960168@s.whatsapp.net id=2AE567717FAAA7119C17 text=我的机器是施乐辉的
+Sent to 8613880960168@s.whatsapp.net: Sent to 8613880960168@s.whatsapp.net (id 3EB0AF1E51C400754C2AF8)
+Processing: chat=8615881199040@s.whatsapp.net id=AC850673C6D32EAF634C6D84BFC41C25 text=我需要射频等离子
+Sent to 8615881199040@s.whatsapp.net: Sent to 8615881199040@s.whatsapp.net (id 3EB0617A8C1C87FAE1AC13)
+Poll: handled=2 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Processing: chat=8613880960168@s.whatsapp.net id=2AEC2384B1BB8A82169F text=发产品规格给我参考吧
+Sent to 8613880960168@s.whatsapp.net: Sent to 8613880960168@s.whatsapp.net (id 3EB0E06634A6F81C4CD0FC)
+Poll: handled=1 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Processing: chat=8613880960168@s.whatsapp.net id=2A4E67E02F87E017F129 text=我要5支，发到秘鲁
+Sent to 8613880960168@s.whatsapp.net: Sent to 8613880960168@s.whatsapp.net (id 3EB0EE523CCF159F6F21B1)
+Poll: handled=1 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Processing: chat=8613880960168@s.whatsapp.net id=2A3FA6E391531AC50245 text=具体是410还是440
+Sent to 8613880960168@s.whatsapp.net: Sent to 8613880960168@s.whatsapp.net (id 3EB08473825173796E6FB9)
+Poll: handled=1 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Processing: chat=8613880960168@s.whatsapp.net id=2A99D0DAF8D5C51243E3 text=这个价格太贵了，我从来没买过这么贵的刀头
+Sent to 8613880960168@s.whatsapp.net: Sent to 8613880960168@s.whatsapp.net (id 3EB0C9FFBFAC95B9BAAD1D)
+Poll: handled=1 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Processing: chat=8613880960168@s.whatsapp.net id=2A521A885C954BDCEC86 text=我的主机型号是Cablator 2
+Sent to 8613880960168@s.whatsapp.net: Sent to 8613880960168@s.whatsapp.net (id 3EB05748E6478221A5956C)
+Poll: handled=1 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Processing: chat=8613880960168@s.whatsapp.net id=2A1EFEFEA07DAC14AD57 text=我之前用的刀头20美金一支
+Sent to 8613880960168@s.whatsapp.net: Sent to 8613880960168@s.whatsapp.net (id 3EB01BD0B8AA70B40477EC)
+Poll: handled=1 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=20.0s
+Poll: handled=0 next_sleep=30.0s
+Poll: handled=0 next_sleep=45.0s
+Poll: handled=0 next_sleep=67.5s
+Poll: handled=0 next_sleep=101.2s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=151.9s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Processing: chat=8615881199040@s.whatsapp.net id=AC035FB6FDEEF21F6DDDCF776CD4D3F9 text=系统和刀头我都需要
+Sent to 8615881199040@s.whatsapp.net: Sent to 8615881199040@s.whatsapp.net (id 3EB0337396FE613F055C21)
+Poll: handled=1 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=20.0s
+Poll: handled=0 next_sleep=30.0s
+Poll: handled=0 next_sleep=45.0s
+Poll: handled=0 next_sleep=67.5s
+Poll: handled=0 next_sleep=101.2s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=151.9s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Processing: chat=8615881199040@s.whatsapp.net id=ACDE801C514C0D2F48303C4EEC396A66 text=针对脊柱和耳鼻喉的有吗
+Sent to 8615881199040@s.whatsapp.net: Sent to 8615881199040@s.whatsapp.net (id 3EB0816C0BB19C1F9F0717)
+Poll: handled=1 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Processing: chat=8615881199040@s.whatsapp.net id=ACC9789DFD0DB89E7AC80D1C9550E142 text=那我们谈谈膝关节90度的等离子吧
+Sent to 8615881199040@s.whatsapp.net: Sent to 8615881199040@s.whatsapp.net (id 3EB0BFA04EA7447E50C740)
+Poll: handled=1 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Processing: chat=8615881199040@s.whatsapp.net id=AC2273659AAA6AD07618B3166F60CC8D text=我只需要刀头，多少钱
+Sent to 8615881199040@s.whatsapp.net: Sent to 8615881199040@s.whatsapp.net (id 3EB0976F7602EBC74E938F)
+Poll: handled=1 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Processing: chat=8615881199040@s.whatsapp.net id=ACB32CD1D468199B9085F0F00BE3EFED text=你们有没有最小起订量
+Sent to 8615881199040@s.whatsapp.net: Sent to 8615881199040@s.whatsapp.net (id 3EB01860BF1824CCE85FD3)
+Poll: handled=1 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Processing: chat=8615881199040@s.whatsapp.net id=AC71CCC714287CDA22ED42BAB487435E text=那我需要2只
+Sent to 8615881199040@s.whatsapp.net: Sent to 8615881199040@s.whatsapp.net (id 3EB0B70A0C4A7CBBB45178)
+Poll: handled=1 next_sleep=5.0s
+Processing: chat=8615881199040@s.whatsapp.net id=ACF9B857EF83DE27E0AF5EE8BB0A72E3 text=美国
+Sent to 8615881199040@s.whatsapp.net: Sent to 8615881199040@s.whatsapp.net (id 3EB001BFE22C0CE536F28F)
+Poll: handled=1 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Processing: chat=8615881199040@s.whatsapp.net id=ACD23DD1E74A74086032C78E2DAB9220 text=需要
+Sent to 8615881199040@s.whatsapp.net: Sent to 8615881199040@s.whatsapp.net (id 3EB04F7B94F1F567D15957)
+Poll: handled=1 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Processing: chat=8615881199040@s.whatsapp.net id=AC1A52717C12C72DC627FA597565C046 text=先发目录和价格表
+Sent to 8615881199040@s.whatsapp.net: Sent to 8615881199040@s.whatsapp.net (id 3EB0132D37DD55947267E8)
+Poll: handled=1 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=20.0s
+Poll: handled=0 next_sleep=30.0s
+Poll: handled=0 next_sleep=45.0s
+Processing: chat=8615881199040@s.whatsapp.net id=ACAC8B1ED679C0A308DFB6130250178F text=你的刀头能适配什么样的主机
+Sent to 8615881199040@s.whatsapp.net: Sent to 8615881199040@s.whatsapp.net (id 3EB0994BB9ACA404C49F1F)
+Poll: handled=1 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=20.0s
+Poll: handled=0 next_sleep=30.0s
+Poll: handled=0 next_sleep=45.0s
+Poll: handled=0 next_sleep=67.5s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=101.2s
+Poll: handled=0 next_sleep=151.9s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Processing: chat=8615881199040@s.whatsapp.net id=AC25FCD41580FBB0E092D34BB319D365 text=这是我们主机型号图片
+Sent to 8615881199040@s.whatsapp.net: Sent to 8615881199040@s.whatsapp.net (id 3EB00058A53BD24230BB21)
+Poll: handled=1 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=20.0s
+Poll: handled=0 next_sleep=30.0s
+Poll: handled=0 next_sleep=45.0s
+Poll: handled=0 next_sleep=67.5s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=101.2s
+Poll: handled=0 next_sleep=151.9s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Processing: chat=8617358540915@s.whatsapp.net id=AC5FF6E8E576328768CFEBF2CA679CC6 text=把价格表发给我一下呢
+Sent to 8617358540915@s.whatsapp.net: Sent to 8617358540915@s.whatsapp.net (id 3EB0FF87053DDE60742A61)
+Processing: chat=8617358540915@s.whatsapp.net id=ACC9C823745834340CD3639FDE4A16E8 text=把价格表发给我一下呢
+Sent to 8617358540915@s.whatsapp.net: Sent to 8617358540915@s.whatsapp.net (id 3EB0882E4BF77EB693DCC2)
+Poll: handled=2 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Processing: chat=8617358540915@s.whatsapp.net id=AC7B113FDBBE9A47B9EC97AFC358B636 text=可以的，把文件发给我吧
+Sent to 8617358540915@s.whatsapp.net: Sent to 8617358540915@s.whatsapp.net (id 3EB0DC89B538594BD1EAF3)
+Poll: handled=1 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=5.0s
+Poll: handled=0 next_sleep=20.0s
+Poll: handled=0 next_sleep=30.0s
+Poll: handled=0 next_sleep=45.0s
+Poll: handled=0 next_sleep=67.5s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=101.2s
+Poll: handled=0 next_sleep=151.9s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
+Poll: handled=0 next_sleep=180.0s
+Poll: handled=0 next_sleep=180.0s
+[compression] Error: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 140413505517376 and this is thread id 140413274527296.
